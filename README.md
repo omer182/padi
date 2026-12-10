@@ -10,7 +10,7 @@ Raspberry Pi Pico · 0.96" OLED · one knob · 3D-printed case · Windows & macO
 
 [**Download**](https://github.com/omer182/padi/releases/latest) · [See the app](#the-app) · [Build it](#1-build-the-pad) · [Flash it](#2-flash-the-firmware) · [Install the app](#3-install-the-app) · [Play](#4-play)
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/omer182)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/riothefirst)
 
 </div>
 
